@@ -2,16 +2,24 @@
 
 For the website iidx.fun: a userscript that adds a clear lamp table to the statistics page, grouped by difficulty tier (地力 / 个人差) for beatmania IIDX Lv11 and Lv12.
 
+## Clear Lamp Table by Difficulty Tier
+
+Shows your clear lamps for each difficulty tier at the top of the statistics page (数据统计) on [iidx.fun](https://www.iidx.fun/).
+
+### Installation
+
+1. Install [Tampermonkey](https://www.tampermonkey.net/) in your browser
+2. Create a new script, paste in the contents of `iidx-lamp-table.user.js`, and save
+3. Log in to iidx.fun and open the statistics page (数据统计)
+
+If the table does not appear, open your browser's extension settings for Tampermonkey and turn on "Allow User Scripts".
+
+### Notes
+
+- This is a third-party tool and is not affiliated with iidx.fun. It may need an update if the site changes.
 ## iidx.fun 各难度点灯表
 
-一个油猴脚本，在 [iidx.fun](https://www.iidx.fun/) 的「数据统计」页顶部显示每一档难度（未定、地力F、个人差E、地力E …… 个人差S+、地力S+）的点灯情况。
-
-## 功能
-
-- 每档一行彩条，按 FC / EXHC / HC / NC / EC / AC / F / NO 显示数量
-- 可切换 Lv11 / Lv12，以及 HARD / NORMAL 难度表
-- 点一行展开该档的全部曲目
-- 默认不计 INF 歌曲，可以勾选包含
+用于在 [iidx.fun](https://www.iidx.fun/) 的「数据统计」页顶部显示每一档难度的点灯情况。
 
 ## 安装
 
@@ -23,5 +31,4 @@ For the website iidx.fun: a userscript that adds a clear lamp table to the stati
 
 ## 说明
 
-- 脚本只读取你登录后能看到的难易度表页面，不会修改点灯记录，也不会把数据发送到其他地方
-- 这是第三方工具，与 iidx.fun 官方无关；网站改版后可能需要更新
+- 此脚本为第三方工具，与 iidx.fun 官方无关；网站改版后可能需要更新
